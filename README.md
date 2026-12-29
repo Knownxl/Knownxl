@@ -35,7 +35,7 @@ Student developer in New Zealand, building under **Known Productions**. I mostly
 
 ## Find me
 
-[![Website](https://img.shields.io/badge/knownproduction.me-000000?style=flat-square&logo=githubpages&logoColor=white)](https://knownproduction.me)
+[![Website](https://img.shields.io/badge/knownxl.github.io-000000?style=flat-square&logo=githubpages&logoColor=white)](https://knownxl.github.io)
 [![Discord](https://img.shields.io/badge/Discord-7289DA?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/YWscj8UpsY)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:knownkbusiness@gmail.com)
 
